@@ -1,0 +1,118 @@
+
+
+body {
+    font-family: "JetBrains Mono", monospace;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.nav {
+    display: flex;
+    width: 100%;
+    background: #4299e1;
+    color: #90cdf4;
+    font-size: 1.5rem;
+    height: auto;
+}
+
+.nav a {
+    margin: 1rem;
+}
+
+.title {
+    font-size: 1.875rem;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.section {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.button {
+    background-color: #4299e1;
+    color: #fff;
+    font-weight: 700;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    border-radius: 0.25rem;
+}
+
+.button:hover {
+    background-color: #2b6cb0;
+}
+
+.footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    padding: 10px;
+    width: 100%;
+    background: #4299e1;
+    text-align: center;
+}
+
+.todo-list {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+    border: 1px solid deepskyblue;
+    margin: auto;
+    margin-bottom: 150px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.todo-item {
+    padding: 10px;
+    margin: 5px;
+    background-color: lightblue;
+    border: 1px solid blue;
+    width: 100%;
+    max-width: 350px;
+}
+
+.details {
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: row;
+}
+
+.del-button {
+    background: radial-gradient(circle,  #ffabab, #c21111);
+    color: white;
+    border: 1px solid black;
+    /*box-shadow: 3px 3px 2px #c21122; !* Reduce shadow on press *!*/
+    /*transition: all 0.1s ease; !* Smooth transitions for effects *!*/
+    max-height: fit-content;
+}
+
+.del-button:hover {
+    background: radial-gradient(circle, rgba(255, 171, 171, 0.44), rgba(194, 17, 17, 0.6));
+    color: grey;
+}
+
+.del-button:active {
+    transform: translate(1px, 1px); /* Move button down on press */
+    background: radial-gradient(circle,  #c21111, #ffabab);
+    color: white;
+}
+
+

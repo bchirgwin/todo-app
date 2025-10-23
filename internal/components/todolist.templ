@@ -1,0 +1,18 @@
+package components
+
+import (
+    "strconv"
+    "github.com/bchirgwin/todo-app/internal/todos"
+)
+
+templ TodoList( t []todos.Todo ){
+    <div class="todo-list" id="todo-list">
+        <form class="todo-item" hx-post="/todos" hx-target="#todo-list" hx-swap="beforeend" hx-on::after-request="document.getElementById('new-todo').value='';document.getElementById('new-todo').focus();">
+            <input id="new-todo" name="new-todo" type=text placeholder="Enter new todo here"></input>
+            <button type="submit">Submit</button>
+        </form>
+            for _, task := range t {
+                @TodoItem( strconv.Itoa(task.Id), task.Title, task.Completed)
+            }
+    </div>
+}

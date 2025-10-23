@@ -1,0 +1,23 @@
+package components
+
+templ TodoItem(id string, todo string, done bool) {
+    <div id={"todo-" + id } class="todo-item">
+        <div class="row">
+            <div>
+                <label>
+                    <input
+                    name={ "todo-" + id }
+                    type="checkbox"
+                    checked?={ done }
+                    hx-post={"/todos/" + id + "/completed" }
+                    hx-trigger="change"
+                    hx-target={ "#todo-" + id }
+                    hx-swap="outerHTML"
+                    />
+                    <span if done { style="text-decoration: line-through;"} else { style="text-decoration: none;" }>{ todo }</span>
+                </label>
+            </div>
+            <button class="del-button" hx-delete={"/todos/" + id} hx-target="closest .todo-item" hx-swap="outerHTML">X</button>
+        </div>
+    </div>
+}
